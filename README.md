@@ -74,3 +74,8 @@ Feedback
 --------
 
 Ask your questions by email: info@teavm.org. Also you can report issues on a project's [issue tracker](https://github.com/konsoletyper/teavm/issues).
+
+## Java in HTML runner demo
+
+A standalone browser runner is available in [`javainhtml-runner/`](javainhtml-runner).
+It provides upload/inspection for `.class` and `.jar` files and can execute TeaVM WebAssembly bundles when packed under `teavm/app.js` and `teavm/app.wasm` inside a jar.
