@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Java In HTML (TeaVM + WebAssembly)</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.min.js"></script>
+  <script defer src="./runner.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Java In HTML</h1>
+    <p>
+      Upload a <code>.class</code> or <code>.jar</code>. The page validates and attempts to run
+      TeaVM-produced WebAssembly bundles directly in your browser.
+    </p>
+
+    <label class="upload">
+      <span>Choose Java artifact</span>
+      <input id="artifactInput" type="file" accept=".class,.jar" />
+    </label>
+
+    <div class="row">
+      <label for="argsInput">Program args</label>
+      <input id="argsInput" type="text" placeholder="arg1 arg2 ..." />
+    </div>
+
+    <div class="row buttons">
+      <button id="inspectBtn" type="button">Inspect</button>
+      <button id="runBtn" type="button" disabled>Run</button>
+      <button id="clearBtn" type="button">Clear</button>
+    </div>
+
+    <section>
+      <h2>Artifact summary</h2>
+      <pre id="summary"></pre>
+    </section>
+
+    <section>
+      <h2>Output</h2>
+      <pre id="output"></pre>
+    </section>
+  </main>
+</body>
+</html>
